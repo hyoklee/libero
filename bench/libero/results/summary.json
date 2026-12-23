@@ -1,0 +1,371 @@
+{
+ "mode": "cte",
+ "totals": {
+  "dataset_bytes": 7412105374,
+  "datasets": 6000,
+  "demos": 500,
+  "episode_len_max": 254,
+  "episode_len_mean": 149.01,
+  "episode_len_min": 114,
+  "fields": {
+   "actions": "float64 (T, 7)",
+   "dones": "uint8 (T)",
+   "obs/agentview_rgb": "uint8 (T, 128, 128, 3)",
+   "obs/ee_ori": "float64 (T, 3)",
+   "obs/ee_pos": "float64 (T, 3)",
+   "obs/ee_states": "float64 (T, 6)",
+   "obs/eye_in_hand_rgb": "uint8 (T, 128, 128, 3)",
+   "obs/gripper_states": "float64 (T, 2)",
+   "obs/joint_states": "float64 (T, 7)",
+   "rewards": "uint8 (T)",
+   "robot_states": "float64 (T, 9)",
+   "states": "float64 (T, 110)"
+  },
+  "file_bytes": 7444084034,
+  "files": 10,
+  "rgb_frames_both_cameras": 149014,
+  "timesteps": 74507
+ },
+ "tasks": [
+  {
+   "id": "T0",
+   "task": "alphabet_soup",
+   "file_bytes": 780145352,
+   "demos": 50,
+   "timesteps": 7808,
+   "len_min": 136,
+   "len_max": 196,
+   "len_mean": 156.2,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7808,
+   "num_samples_match": true,
+   "language_instruction": "pick up the alphabet soup and place it in the basket",
+   "episode_mb_min": 13.4,
+   "episode_mb_max": 19.3,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T1",
+   "task": "cream_cheese",
+   "file_bytes": 718919781,
+   "demos": 50,
+   "timesteps": 7194,
+   "len_min": 119,
+   "len_max": 187,
+   "len_mean": 143.9,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7194,
+   "num_samples_match": true,
+   "language_instruction": "pick up the cream cheese and place it in the basket",
+   "episode_mb_min": 11.7,
+   "episode_mb_max": 18.4,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T2",
+   "task": "salad_dressing",
+   "file_bytes": 664188039,
+   "demos": 50,
+   "timesteps": 6641,
+   "len_min": 115,
+   "len_max": 216,
+   "len_mean": 132.8,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 6641,
+   "num_samples_match": true,
+   "language_instruction": "pick up the salad dressing and place it in the basket",
+   "episode_mb_min": 11.3,
+   "episode_mb_max": 21.2,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T3",
+   "task": "bbq_sauce",
+   "file_bytes": 734212272,
+   "demos": 50,
+   "timesteps": 7348,
+   "len_min": 123,
+   "len_max": 222,
+   "len_mean": 147.0,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7348,
+   "num_samples_match": true,
+   "language_instruction": "pick up the bbq sauce and place it in the basket",
+   "episode_mb_min": 12.1,
+   "episode_mb_max": 21.8,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T4",
+   "task": "ketchup",
+   "file_bytes": 804674488,
+   "demos": 50,
+   "timesteps": 8056,
+   "len_min": 135,
+   "len_max": 251,
+   "len_mean": 161.1,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 8056,
+   "num_samples_match": true,
+   "language_instruction": "pick up the ketchup and place it in the basket",
+   "episode_mb_min": 13.3,
+   "episode_mb_max": 24.7,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T5",
+   "task": "tomato_sauce",
+   "file_bytes": 735593408,
+   "demos": 50,
+   "timesteps": 7364,
+   "len_min": 126,
+   "len_max": 184,
+   "len_mean": 147.3,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7364,
+   "num_samples_match": true,
+   "language_instruction": "pick up the tomato sauce and place it in the basket",
+   "episode_mb_min": 12.4,
+   "episode_mb_max": 18.1,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T6",
+   "task": "butter",
+   "file_bytes": 785532626,
+   "demos": 50,
+   "timesteps": 7865,
+   "len_min": 144,
+   "len_max": 207,
+   "len_mean": 157.3,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7865,
+   "num_samples_match": true,
+   "language_instruction": "pick up the butter and place it in the basket",
+   "episode_mb_min": 14.2,
+   "episode_mb_max": 20.3,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T7",
+   "task": "milk",
+   "file_bytes": 727315202,
+   "demos": 50,
+   "timesteps": 7281,
+   "len_min": 126,
+   "len_max": 196,
+   "len_mean": 145.6,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7281,
+   "num_samples_match": true,
+   "language_instruction": "pick up the milk and place it in the basket",
+   "episode_mb_min": 12.4,
+   "episode_mb_max": 19.3,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T8",
+   "task": "chocolate_pudding",
+   "file_bytes": 797322420,
+   "demos": 50,
+   "timesteps": 7982,
+   "len_min": 145,
+   "len_max": 224,
+   "len_mean": 159.6,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 7982,
+   "num_samples_match": true,
+   "language_instruction": "pick up the chocolate pudding and place it in the basket",
+   "episode_mb_min": 14.3,
+   "episode_mb_max": 22.0,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  },
+  {
+   "id": "T9",
+   "task": "orange_juice",
+   "file_bytes": 696180446,
+   "demos": 50,
+   "timesteps": 6968,
+   "len_min": 114,
+   "len_max": 254,
+   "len_mean": 139.4,
+   "states_dim": [
+    110
+   ],
+   "attr_num_demos": 50,
+   "attr_total": 6968,
+   "num_samples_match": true,
+   "language_instruction": "pick up the orange juice and place it in the basket",
+   "episode_mb_min": 11.2,
+   "episode_mb_max": 25.0,
+   "attr_keys_data": [
+    "bddl_file_name",
+    "env_args",
+    "env_name",
+    "macros_image_convention",
+    "num_demos",
+    "problem_info",
+    "tag",
+    "total"
+   ],
+   "attr_keys_demo": [
+    "init_state",
+    "model_file",
+    "num_samples"
+   ]
+  }
+ ]
+}
