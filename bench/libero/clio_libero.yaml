@@ -1,0 +1,32 @@
+# Private clio-core runtime for LIBERO-Object (port 9816, apart from the
+# Marlinks-NS runtime's 9815). The ten files hold 6.93 GiB. A RAM tier costs
+# about twice that in runtime memory (14.5 GB RSS measured), so the tier is a
+# file under $LIBERO_SCRATCH; clio_run.sh fills in the path.
+networking:
+  port: 9816
+runtime:
+  num_threads: 8
+  queue_depth: 8192
+compose:
+  - mod_name: clio_bdev
+    pool_name: "ram::libero_default_bdev"
+    pool_query: local
+    pool_id: "301.0"
+    bdev_type: ram
+    capacity: "1g"
+  - mod_name: clio_cae_core
+    pool_name: cae_main
+    pool_query: local
+    pool_id: "400.0"
+    next_pool_id: "512.0"
+  - mod_name: clio_cte_core
+    pool_name: cte_main
+    pool_query: local
+    pool_id: "512.0"
+    storage:
+      - path: "@LIBERO_SCRATCH@/cte_tier.dat"
+        bdev_type: "file"
+        capacity_limit: "12GB"
+        score: 1.0
+    dpe:
+      dpe_type: "max_bw"
